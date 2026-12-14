@@ -1,0 +1,270 @@
+{
+  "tasks": [
+    {
+      "name": "Découverte du projet",
+      "start": "2026-11-09",
+      "end": "2026-11-13",
+      "type": "task",
+      "color": "indigo",
+      "indent": 0,
+      "resources": [
+        "Romain",
+        "Shaun"
+      ],
+      "url": "#decouverte"
+    },
+    {
+      "name": "Expression du besoin",
+      "start": "2026-11-16",
+      "end": "2026-11-20",
+      "type": "summary",
+      "color": "green-sum",
+      "indent": 0,
+      "resources": [],
+      "url": ""
+    },
+    {
+      "name": "Formulation écrite du besoin",
+      "start": "2026-11-16",
+      "end": "2026-11-20",
+      "type": "task",
+      "color": "green",
+      "indent": 1,
+      "resources": [
+        "Romain"
+      ],
+      "url": "https://shopmobility-co.github.io/projet-shop-mobility/projet%20digramme/formulation%20%C3%A9crite%20du%20besoin%20FRANCAIS.pdf"
+    },
+    {
+      "name": "Diagramme bête à cornes",
+      "start": "2026-11-16",
+      "end": "2026-11-20",
+      "type": "task",
+      "color": "green",
+      "indent": 1,
+      "resources": [
+        "Shaun"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Première formulation de la valeur ajoutée",
+      "start": "2026-11-16",
+      "end": "2026-11-20",
+      "type": "task",
+      "color": "green",
+      "indent": 1,
+      "resources": [
+        "Shaun"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Fin : Expression du besoin",
+      "start": "2026-11-16",
+      "end": "2026-11-16",
+      "type": "milestone",
+      "color": "",
+      "indent": 1,
+      "resources": [],
+      "url": "#fin-besoin"
+    },
+    {
+      "name": "Analyse de l'existant, brevets et normes",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "type": "summary",
+      "color": "cyan-sum",
+      "indent": 0,
+      "resources": [],
+      "url": ""
+    },
+    {
+      "name": "Analyse des solutions existantes",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "type": "task",
+      "color": "cyan",
+      "indent": 1,
+      "resources": [
+        "Shaun"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Recherche de brevets",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "type": "task",
+      "color": "cyan",
+      "indent": 1,
+      "resources": [
+        "Romain"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Recherche des normes et réglementations",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "type": "task",
+      "color": "cyan",
+      "indent": 1,
+      "resources": [
+        "Romain"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Fin : Analyse de l'existant",
+      "start": "2026-11-23",
+      "end": "2026-11-23",
+      "type": "milestone",
+      "color": "",
+      "indent": 1,
+      "resources": [],
+      "url": "#fin-existant"
+    },
+    {
+      "name": "Contexte, cas d'utilisation et exigences",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "type": "summary",
+      "color": "purple-sum",
+      "indent": 0,
+      "resources": [],
+      "url": ""
+    },
+    {
+      "name": "Context du projet",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "type": "task",
+      "color": "purple",
+      "indent": 1,
+      "resources": [
+        "Shaun"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Cas d'utilisation",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "type": "task",
+      "color": "purple",
+      "indent": 1,
+      "resources": [
+        "Romain"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Exigences du système",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "type": "task",
+      "color": "purple",
+      "indent": 1,
+      "resources": [
+        "Romain",
+        "Shaun"
+      ],
+      "url": "https://diagrams.net"
+    },
+    {
+      "name": "Fin : Contexte et exigences",
+      "start": "2026-11-23",
+      "end": "2026-11-23",
+      "type": "milestone",
+      "color": "",
+      "indent": 1,
+      "resources": [],
+      "url": "#fin-contexte"
+    },
+    {
+      "name": "Chaîne fonctionnelle et répartition des responsabilités",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "type": "summary",
+      "color": "pink-sum",
+      "indent": 0,
+      "resources": [],
+      "url": ""
+    },
+    {
+      "name": "Elaboration de la chaîne fonctionnelle",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "type": "task",
+      "color": "pink",
+      "indent": 1,
+      "resources": [
+        "Shaun"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Repartition des responsabilités entre les élèves",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "type": "task",
+      "color": "pink",
+      "indent": 1,
+      "resources": [
+        "Romain"
+      ],
+      "url": "#responsabilites"
+    },
+    {
+      "name": "Mise en cohérence collective",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "type": "task",
+      "color": "pink",
+      "indent": 1,
+      "resources": [
+        "Romain",
+        "Shaun"
+      ],
+      "url": "#coherence"
+    },
+    {
+      "name": "Fin : Chaîne fonctionnelle",
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "type": "milestone",
+      "color": "",
+      "indent": 1,
+      "resources": [],
+      "url": "#fin-chaine"
+    },
+    {
+      "name": "Diagramme de Gantt",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "type": "task",
+      "color": "orange",
+      "indent": 0,
+      "resources": [
+        "Romain",
+        "Shaun"
+      ],
+      "url": "https://shopmobility-co.github.io/projet-shop-mobility/projet%20digramme/HTML/fichier%20FRANCAIS/diagrammeexigences-Exigence%20diagramme.drawio.html"
+    },
+    {
+      "name": "Préparation de la première revue de projet",
+      "start": "2026-12-07",
+      "end": "2026-12-11",
+      "type": "task",
+      "color": "teal",
+      "indent": 0,
+      "resources": [
+        "Romain",
+        "Shaun"
+      ],
+      "url": "#revue-projet"
+    }
+  ],
+  "customColors": []
+}
