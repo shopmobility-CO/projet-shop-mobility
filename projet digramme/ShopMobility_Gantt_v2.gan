@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project name="ShopMobility" company="" webLink="" view-date="2026-11-09" view-index="0" gantt-divider-location="520" resource-divider-location="300" version="3.0" locale="fr_FR">
+  <description />
+  <calendars>
+    <day-types>
+      <day-type id="0" />
+      <day-type id="1" />
+      <default-week id="1" name="default" sun="1" mon="0" tue="1" wed="1" thu="1" fri="1" sat="1" />
+      <only-show-weekends value="false" />
+    </day-types>
+  </calendars>
+  <tasks empty-milestones="true">
+    <taskproperties />
+    <task id="0" name="Découverte du projet" color="#6366F1" meeting="false" start="2026-11-09" duration="1" complete="0" expand="true">
+      <notes>Présentation du projet de terminal STI2D par M.COLARD</notes>
+    </task>
+    <task id="1" name="Expression du besoin" color="#6FAE2F" meeting="false" start="2026-11-16" duration="1" complete="0" expand="true">
+      <task id="2" name="Formulation écrite du besoin" color="#6FAE2F" meeting="false" start="2026-11-16" duration="1" complete="0" expand="true">
+        <notes>formulation écrite du besoin</notes>
+      </task>
+      <task id="3" name="Diagramme bête à cornes" color="#6FAE2F" meeting="false" start="2026-11-16" duration="1" complete="0" expand="true">
+        <notes>diagramme bête à cornes</notes>
+      </task>
+      <task id="4" name="Première formulation de la valeur ajoutée du projet" color="#6FAE2F" meeting="false" start="2026-11-16" duration="1" complete="0" expand="true">
+        <notes>Première formulation de la valeur ajoutée du projet</notes>
+      </task>
+      <task id="5" name="Fin : Expression du besoin" color="#222222" meeting="true" start="2026-11-16" duration="0" complete="0" expand="true" />
+    </task>
+    <task id="6" name="Analyse de l'existant, brevets et normes" color="#009AC0" meeting="false" start="2026-11-23" duration="1" complete="0" expand="true">
+      <task id="7" name="Analyse des solutions existantes" color="#009AC0" meeting="false" start="2026-11-23" duration="1" complete="0" expand="true">
+        <notes>tableau comparatif des solutions existantes et conclusion</notes>
+      </task>
+      <task id="8" name="Recherche de brevets" color="#009AC0" meeting="false" start="2026-11-23" duration="1" complete="0" expand="true">
+        <notes>synthèse des brevets identifiés</notes>
+      </task>
+      <task id="9" name="Recherche des normes et réglementations" color="#009AC0" meeting="false" start="2026-11-23" duration="1" complete="0" expand="true">
+        <notes>tableau des normes et contraintes réglementaires identifiées</notes>
+      </task>
+      <task id="10" name="Fin : Analyse de l'existant" color="#222222" meeting="true" start="2026-11-23" duration="0" complete="0" expand="true" />
+    </task>
+    <task id="11" name="Contexte, cas d'utilisation et exigences" color="#9B3DF5" meeting="false" start="2026-11-23" duration="1" complete="0" expand="true">
+      <task id="12" name="Context du projet" color="#9B3DF5" meeting="false" start="2026-11-23" duration="1" complete="0" expand="true">
+        <notes>diagramme de context</notes>
+      </task>
+      <task id="13" name="Cas d'utilisation" color="#9B3DF5" meeting="false" start="2026-11-23" duration="1" complete="0" expand="true">
+        <notes>Diagramme use case</notes>
+      </task>
+      <task id="14" name="Exigences du système" color="#9B3DF5" meeting="false" start="2026-11-23" duration="1" complete="0" expand="true">
+        <notes>Diagramme des exigences</notes>
+      </task>
+      <task id="15" name="Fin : Contexte et exigences" color="#222222" meeting="true" start="2026-11-23" duration="0" complete="0" expand="true" />
+    </task>
+    <task id="16" name="Chaîne fonctionnelle et répartition des responsabilités" color="#E5486A" meeting="false" start="2026-11-30" duration="1" complete="0" expand="true">
+      <task id="17" name="Elaboration de la chaîne fonctionnelle" color="#E5486A" meeting="false" start="2026-11-30" duration="1" complete="0" expand="true">
+        <notes>Schéma de la chaîne fonctionnelle</notes>
+      </task>
+      <task id="18" name="Repartition des responsabilités entre les éleves" color="#E5486A" meeting="false" start="2026-11-30" duration="1" complete="0" expand="true">
+        <notes>Chaîne fonctionelle</notes>
+      </task>
+      <task id="19" name="Mise en cohérence collective" color="#E5486A" meeting="false" start="2026-11-30" duration="1" complete="0" expand="true" />
+      <task id="20" name="Fin : Chaîne fonctionnelle" color="#222222" meeting="true" start="2026-11-30" duration="0" complete="0" expand="true" />
+    </task>
+    <task id="21" name="Diagramme de Gantt" color="#E8912D" meeting="false" start="2026-11-30" duration="1" complete="0" expand="true" />
+    <task id="22" name="Préparation de la première revue de projet" color="#14907A" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+      <notes>diaporama de présentation</notes>
+    </task>
+  </tasks>
+  <resources>
+    <resource id="0" name="Shaun" function="Default:0" contacts="" phone="" />
+    <resource id="1" name="Romain" function="Default:0" contacts="" phone="" />
+  </resources>
+  <allocations>
+    <allocation task-id="0" resource-id="0" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="0" resource-id="1" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="2" resource-id="1" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="3" resource-id="0" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="4" resource-id="0" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="7" resource-id="0" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="8" resource-id="1" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="9" resource-id="1" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="12" resource-id="0" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="13" resource-id="1" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="14" resource-id="0" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="14" resource-id="1" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="17" resource-id="0" function="Default:0" responsible="false" load="100.0" />
+    <allocation task-id="21" resource-id="1" function="Default:0" responsible="false" load="100.0" />
+  </allocations>
+  <vacations />
+  <roles roleset-name="Default" />
+</project>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="ShopMobility" company="" webLink="" view-date="2026-11-09" view-index="0" gantt-divider-location="520" resource-divider-location="300" version="3.3.3330" locale="fr_FR">
+    <description/>
+    <view zooming-state="default:2" id="gantt-chart">
+        <field id="tpd15" name="Notes" width="20" order="-1"/>
+        <field id="tpd3" name="Nom" width="297" order="0"/>
+        <field id="tpd4" name="Date de début" width="111" order="1"/>
+        <field id="tpd5" name="Date de fin" width="111" order="2"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="203" order="0"/>
+        <field id="1" name="Rôle par défaut" width="78" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="61c16145440c4c1cb1d8f3eafff7bcc8" name="Découverte du projet" color="#6366f1" meeting="false" start="2026-11-09" duration="5" complete="0" expand="true">
+            <notes><![CDATA[Présentation du projet de terminal STI2D par M.COLARD]]></notes>
+        </task>
+        <task id="1" uid="fa3a72075d144e2a8cc9a992aeecc049" name="Expression du besoin" color="#8bc34a" meeting="false" start="2026-11-16" duration="7" complete="0" expand="true">
+            <task id="9" uid="e94e4446c1b94aa2b3233bb2835be432" name="Formulation écrite du besoin" color="#8bc34a" meeting="false" start="2026-11-16" duration="5" complete="0" webLink="https%3A%2F%2Fraw.githubusercontent.com%2Fshopmobility-CO%2Fprojet-shop-mobility%2Fecbb28c2eea1cc9a01e03ec3a849f157891fe267%2FSysML%2Fformulation+%C3%A9crite+du+besoin+FRANCAIS.pdf" expand="true">
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="8" uid="c5b61fa4b8f8480f8a7c7021f396406a" name="Diagramme  bête à cornes" color="#8bc34a" meeting="false" start="2026-11-16" duration="5" complete="0" expand="true">
+                <depend id="7" type="2" difference="0" hardness="Strong"/>
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="7" uid="0f65fc41dfa74e35835e7d7fecbc210c" name="Formulation de la valeur ajoutée" color="#8bc34a" meeting="false" start="2026-11-23" duration="2" complete="0" expand="true">
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="10" uid="c367a4e8c6fa4713a8d14fd945ffda8c" name="Livraison livrable expression du besoin" color="#8bc34a" meeting="true" start="2026-11-25" duration="0" complete="0" expand="true"/>
+        </task>
+        <task id="2" uid="d578c9b6a6394421b39e59b3bc7f4ea8" name="Analyse de l'existant, brevets et normes" color="#00b0dc" meeting="false" start="2026-11-23" duration="5" complete="0" expand="true"/>
+        <task id="3" uid="0f270f7d55d54f488fcbd66b3b1df6bf" name="Contexte, cas d'utilisation et exigences" color="#9b3df5" meeting="false" start="2026-11-23" duration="10" complete="0" expand="true"/>
+        <task id="4" uid="188e2be5aff5490b86f3c1b2282e6d7f" name="Chaîne fonctionnelle et répartition des responsabilités" color="#f25c7a" meeting="false" start="2026-11-23" duration="5" complete="0" expand="true"/>
+        <task id="5" uid="e58576aab0be4a7e8747d259d49627e9" name="Diagramme de Gantt" color="#ffae42" meeting="false" start="2026-11-30" duration="5" complete="0" expand="true"/>
+        <task id="6" uid="ee00ce2fb91345398578c039b736988d" name="Préparation de la première revue de projet" color="#14a38b" meeting="false" start="2026-12-07" duration="5" complete="0" expand="true"/>
+    </tasks>
+    <resources>
+        <resource id="0" name="Shaun" function="Default:0" contacts="" phone=""/>
+        <resource id="1" name="Romain" function="Default:0" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="0" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="1" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="2" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="3" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="4" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="5" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="6" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="7" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="8" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="9" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="10" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="0" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="1" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="2" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="3" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="4" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="5" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="6" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="7" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="8" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="9" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="10" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
